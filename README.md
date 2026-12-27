@@ -1,5 +1,7 @@
 # Local Data Converter · 本地数据工作台
 
+**[在线试用（无需安装）](https://yscyao.com/tools/data/)** · [Try online](https://yscyao.com/tools/data/)（也可继续下载或克隆并离线使用。）
+
 一个不需要安装软件、不调用外部 API 的 JSON / CSV / TSV 工具。直接在浏览器中完成转换、检查与下载，适合日常数据清洗、开发调试和表格整理。
 
 **MIT License · JavaScript · No dependencies**
